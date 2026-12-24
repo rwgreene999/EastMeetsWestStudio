@@ -388,7 +388,7 @@
       EMAIL +
       "</a>" +
       '<dl class="contact-details">' +
-      "<div><dt>Studio mail</dt><dd>P.O. Box 2322<br>Marco Island, Florida 34146</dd></div>" +
+      "<div><dt>Studio mail</dt><dd>P.O. Box 356<br>Signal Mountain, TN 37377</dd></div>" +
       "<div><dt>Works</dt><dd>Original watercolors on rice paper, matted to size</dd></div>" +
       "</dl>" +
       "</aside>" +
