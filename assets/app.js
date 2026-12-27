@@ -360,7 +360,7 @@
       '<header class="page-head center-head">' +
       '<p class="eyebrow">Contact &amp; Studio</p>' +
       "<h1>Get in touch with the artist</h1>" +
-      '<p class="page-lead">If you\'re interested in any of the artwork, or would like to discuss a piece, please get in touch.</p>' +
+      '<p class="page-lead">If you\'re interested in any of the artwork, or would like to discuss a piece, please get in touch.  These items are not for sale.</p>' +
       "</header>" +
       '<div class="contact-grid">' +
       '<section class="panel bio-panel">' +
