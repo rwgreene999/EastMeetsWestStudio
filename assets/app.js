@@ -360,7 +360,7 @@
       '<header class="page-head center-head">' +
       '<p class="eyebrow">Contact &amp; Studio</p>' +
       "<h1>Get in touch with the artist</h1>" +
-      '<p class="page-lead">If you are interested in contacting, talking, or buying any art for sale, let us know.</p>' +
+      '<p class="page-lead">If you\'re interested in any of the artwork, or would like to discuss a piece, please get in touch.</p>' +
       "</header>" +
       '<div class="contact-grid">' +
       '<section class="panel bio-panel">' +
@@ -388,7 +388,7 @@
       EMAIL +
       "</a>" +
       '<dl class="contact-details">' +
-      "<div><dt>Studio mail</dt><dd>P.O. Box 356<br>Signal Mountain, TN 37377</dd></div>" +
+      "<div><dt>Studio mail</dt><dd><br>Signal Mountain, TN 37377</dd></div>" +
       "<div><dt>Works</dt><dd>Original watercolors on rice paper, matted to size</dd></div>" +
       "</dl>" +
       "</aside>" +

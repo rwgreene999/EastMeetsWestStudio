@@ -7,7 +7,7 @@ window.EMW_DATA = {
   studio: {
     name: "East Meets West Studio",
     artist: "Edythe T. Newbourne",
-    address: "PO Box 356 Signal Mountain, TN 37377",
+    address: "Signal Mountain, TN 37377",
   },
 
   categories: [
